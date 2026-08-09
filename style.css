@@ -15,7 +15,11 @@ a:link {
         text-decoration: none;
         padding: 10px 15px; /* Adds some padding for better clickability */
     }
-    
+
+a:visited {
+    color: #EBE0CE;
+}
+
 /* Mouse over link */
 a:hover {
     color: #112917;
@@ -45,7 +49,7 @@ img {
 }
 
 .logo-photo {
-    max-width: 40%;
+    max-width: 60%;
     height: auto;
 }
 
@@ -202,7 +206,11 @@ a.icon-link:link {
     color: #112917;
         
 }
-    
+
+a.icon-link:visited {
+    color: #112917;
+} 
+
 /* Mouse over link */
 a.icon-link:hover {
     color: #EBE0CE;

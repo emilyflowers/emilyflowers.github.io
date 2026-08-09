@@ -1,0 +1,257 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #96A797;
+    font-family: Tahoma, Verdana;
+}
+
+/* Default link */
+a:link {
+        color: #EBE0CE;
+        text-decoration: none;
+        padding: 10px 15px; /* Adds some padding for better clickability */
+    }
+    
+/* Mouse over link */
+a:hover {
+    color: #112917;
+}
+
+a.active {
+    text-decoration: underline;
+}
+
+div {
+    width: 100%;
+    
+} 
+
+img {
+    border-radius: 12px; /* Adds rounded corners to images */
+}
+
+
+.upper-section {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;   /* Keeps the image aligned to the very top */
+    min-height: 300px; /* Ensures the section has a minimum height */
+    width: 100%;
+    background-color: #5C7465; /* Matches the nav-bar color for a cohesive look */
+}
+
+.logo-photo {
+    max-width: 40%;
+    height: auto;
+}
+
+
+h1 { 
+    color: #EBE0CE;
+    text-align: center;
+    margin: auto;
+    
+}
+
+h2 { 
+    color: #112917;
+
+    
+}
+
+
+p {
+    text-align: left;
+    margin-bottom: 10px;
+
+}
+
+.nav-bar {
+    background-color: #5C7465;
+    overflow: hidden;
+    display: flex;
+    justify-content: flex-end;
+    padding: 10px 10px; /* Adds some vertical padding */
+
+    
+}
+
+.about-me-section {
+  display: flex;         /* Activates flexbox layout */
+  justify-content: center;
+  align-items: center;   /* Vertically centers the text and image */
+  gap: 10px;             /* Adds space between the photo and the paragraph */
+  min-height: 300px;
+  margin-top: 50px;           /* Adds space around the section */
+  padding: 40px;        /* Adds padding inside the section */
+}
+
+/* Container layout for Mobile screens */
+@media (max-width: 768px) {
+  .about-me-section {
+    flex-direction: column; /* Switches alignment to vertical */
+  }
+}
+
+#profile-photo {
+  max-width: 300px;          /* Sets a fixed width for your image */
+  height: auto;          /* Maintains the photo aspect ratio */
+  border-radius: 12px;
+}
+
+.about-me {
+    flex: 1;  
+    max-width: 800px;   /* Limits the width of the paragraph for better readability */
+    margin: 5px auto;  /* Centers the paragraph horizontally */
+    line-height: 1.5;   /* Improves readability with line spacing */
+    color: #112917;     /* Ensures text color is consistent with h2 */
+}
+
+.contact-me-section {
+    margin-top: 50px;           /* Adds space around the section */
+}
+
+.resume-section {
+    display: flex;         /* Activates flexbox layout */
+    justify-content: center;
+    align-items: center;   /* Vertically centers the text and image */
+    gap: 10px;             /* Adds space between the photo and the paragraph */
+    min-height: 300px;
+    padding: 30px 50px 30px 90px;
+}
+
+/* Container layout for Mobile screens */
+@media (max-width: 768px) {
+  .resume-section {
+    flex-direction: column; /* Switches alignment to vertical */
+  }
+}
+
+.education-section {
+    background-color: rgba(217, 224, 205, 0.3); /* Semi-transparent background for a softer look */
+    max-width: 600px;   /* Limits the width of the paragraph for better readability */
+    padding: 20px;        /* Adds padding inside the section */
+    margin: 20px;  
+    border-radius: 12px;
+    
+}
+
+.left-blockquote {
+    border-left: 5px solid #112917; /* Adds a left border to the blockquote */
+    line-height: 1.5; /* Improves readability with line spacing */
+    padding: 10px 20px; /* Adds padding inside the blockquote */
+    margin-bottom: 10px; /* Adds space below each blockquote */
+    
+}
+
+p.right-blockquote-text {
+    text-align: right; /* Aligns the content to the left */
+}
+
+.work-section {
+    background-color: rgba(217, 224, 205, 0.3); /* Semi-transparent background for a softer look */
+    max-width: 600px;   /* Limits the width of the paragraph for better readability */
+    padding: 20px;        /* Adds padding inside the section */
+    margin: 20px;  
+    text-align: right; /* Aligns the content to the right */
+    border-radius: 12px;
+   
+}
+
+.right-blockquote {
+    border-right: 5px solid #112917; /* Adds a right border to the blockquote */
+    line-height: 1.5; /* Improves readability with line spacing */
+    padding: 10px 20px; /* Adds padding inside the blockquote */
+    margin-bottom: 10px; /* Adds space below each blockquote */
+    
+}
+
+.icon {
+    max-width: 25%; /* Adjust the size of the icon */
+    height: auto;
+}
+
+.centered-title {
+    text-align: center;
+    margin: 40px 0; /* Adds vertical spacing around the title */
+}
+
+.contact-icon-section {
+    display: flex;         /* Activates flexbox layout */
+    justify-content: center;
+    align-items: center;   /* Vertically centers the text and image */
+    min-height: 200px;
+   
+}
+
+.icon-box {
+    display: flex;
+    flex-direction: column; /* Stacks the icon and text vertically */
+    align-items: center;    /* Centers the icon and text horizontally */
+    margin: 0 20px;         /* Adds horizontal spacing between icons */
+    text-align: center;      /* Centers the text below the icon */
+}
+
+
+
+a.icon-link:link {
+    color: #112917;
+        
+}
+    
+/* Mouse over link */
+a.icon-link:hover {
+    color: #EBE0CE;
+}
+
+a.return {
+    display: flex;
+    justify-content: flex-end;
+}
+
+
+.certifications-icon-section {
+    display: flex;         /* Activates flexbox layout */
+    justify-content: center;
+    align-items: center;   /* Vertically centers the text and image */
+    min-height: 200px;
+    margin-bottom: 20px; /* Adds space below the section */
+}
+
+/* Container layout for Mobile screens */
+@media (max-width: 768px) {
+  .certifications-icon-section {
+    flex-direction: column; /* Switches alignment to vertical */
+  }
+}
+
+img.certification-icon {
+    max-width: 50%; /* Adjust the size of the icon */
+    height: auto;
+    border-radius: 12px;
+}
+
+.projects-section {
+    display: flex;         /* Activates flexbox layout */
+    justify-content: center;
+    align-items: center;   /* Vertically centers the text and image */
+    min-height: 200px;
+    padding: 50px;
+}
+
+/* Container layout for Mobile screens */
+@media (max-width: 768px) {
+  .projects-section {
+    flex-direction: column; /* Switches alignment to vertical */
+  }
+}
+
+
+footer {
+    min-height: 50px;
+    background-color: #5C7465;
+}

@@ -1,36 +1,34 @@
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+    margin: 0; /* Removes default margin from all elements */
+    padding: 0; /* Removes default padding from all elements */
+    box-sizing: border-box; /* Ensures padding and border are included in the element's total width and height */
 }
 
 body {
-    background-color: #96A797;
-    font-family: Tahoma, Verdana;
+    background-color: #96A797; /* Sets a soft green background color for the entire page */
+    font-family: Tahoma, Verdana; /* Sets a clean and readable font for the entire page */
 }
 
-/* Default link */
 a:link {
-        color: #EBE0CE;
-        text-decoration: none;
+        color: #EBE0CE; /* Sets the default link color to a light cream */
+        text-decoration: none; /* Removes underline from links */
         padding: 10px 15px; /* Adds some padding for better clickability */
     }
 
 a:visited {
-    color: #EBE0CE;
+    color: #EBE0CE; /* Keeps the visited link color consistent with the default link color */
 }
 
-/* Mouse over link */
 a:hover {
-    color: #112917;
+    color: #112917; /* Changes color on hover for better user experience */
 }
 
 a.active {
-    text-decoration: underline;
+    text-decoration: underline; /* Indicates the current page */
 }
 
 div {
-    width: 100%;
+    width: 100%; /* Ensures divs take full width of their container */
     
 } 
 
@@ -40,58 +38,58 @@ img {
 
 
 .upper-section {
-    display: flex;
-    justify-content: center;
-    align-items: flex-start;   /* Keeps the image aligned to the very top */
+    display: flex; /* Activates flexbox layout */
+    justify-content: center; /* Centers the content horizontally */
+    align-items: flex-start; /* Keeps the image aligned to the very top */
     min-height: 300px; /* Ensures the section has a minimum height */
-    width: 100%;
-    background-color: #5C7465; /* Matches the nav-bar color for a cohesive look */
+    width: 100%; /* Ensures the section takes full width of the viewport */
+    background-color: #5C7465;  /* Matches the nav-bar color for a cohesive look */
 }
 
 .logo-photo {
-    max-width: 60%;
-    height: auto;
+    max-width: 60%; /* Adjust the size of the logo */
+    height: auto; /* Maintains the logo aspect ratio */
 }
 
 
 h1 { 
-    color: #EBE0CE;
-    text-align: center;
-    margin: auto;
+    color: #EBE0CE; /* Sets the main heading color to a light cream */
+    text-align: center; /* Centers the main heading */
+    margin: auto; /* Centers the heading vertically within its container */
     
 }
 
 h2 { 
-    color: #112917;
+    color: #112917; /* Sets the subheading color to a dark green for contrast */
 
     
 }
 
 
 p {
-    text-align: left;
-    margin-bottom: 10px;
+    text-align: left; /* Aligns paragraph text to the left for readability */
+    margin-bottom: 10px; /* Adds space below each paragraph for better separation */
 
 }
 
 .nav-bar {
-    background-color: #5C7465;
-    overflow: hidden;
-    display: flex;
-    justify-content: flex-end;
+    background-color: #5C7465; /* Sets a dark green background color for the navigation bar */
+    overflow: hidden; /* Ensures that the content doesn't overflow the container */
+    display: flex; /* Activates flexbox layout */
+    justify-content: flex-end; /* Aligns the navigation links to the right */
     padding: 10px 10px; /* Adds some vertical padding */
 
     
 }
 
 .about-me-section {
-  display: flex;         /* Activates flexbox layout */
-  justify-content: center;
-  align-items: center;   /* Vertically centers the text and image */
-  gap: 10px;             /* Adds space between the photo and the paragraph */
-  min-height: 300px;
-  margin-top: 50px;           /* Adds space around the section */
-  padding: 40px;        /* Adds padding inside the section */
+  display: flex; /* Activates flexbox layout */
+  justify-content: center; /* Centers the content horizontally */
+  align-items: center; /* Vertically centers the text and image */
+  gap: 30px; /* Adds space between the photo and the paragraph */
+  min-height: 300px; /* Ensures the section has a minimum height */
+  margin-top: 50px; /* Adds space around the section */
+  padding: 40px; /* Adds padding inside the section */
 }
 
 /* Container layout for Mobile screens */
@@ -102,30 +100,29 @@ p {
 }
 
 #profile-photo {
-  max-width: 300px;          /* Sets a fixed width for your image */
-  height: auto;          /* Maintains the photo aspect ratio */
-  border-radius: 12px;
+  max-width: 300px; /* Sets a fixed width for your image */
+  height: auto; /* Maintains the photo aspect ratio */
+  border-radius: 12px; /* Adds rounded corners to the photo */
 }
 
 .about-me {
     flex: 1;  
-    max-width: 800px;   /* Limits the width of the paragraph for better readability */
-    margin: 5px auto;  /* Centers the paragraph horizontally */
-    line-height: 1.5;   /* Improves readability with line spacing */
-    color: #112917;     /* Ensures text color is consistent with h2 */
+    max-width: 800px; /* Limits the width of the paragraph for better readability */
+    line-height: 1.5; /* Improves readability with line spacing */
+    color: #112917; /* Ensures text color is consistent with h2 */
 }
 
 .contact-me-section {
-    margin-top: 50px;           /* Adds space around the section */
+    margin-top: 50px; /* Adds space around the section */
 }
 
 .resume-section {
-    display: flex;         /* Activates flexbox layout */
-    justify-content: center;
-    align-items: center;   /* Vertically centers the text and image */
-    gap: 10px;             /* Adds space between the photo and the paragraph */
-    min-height: 300px;
-    padding: 30px 50px 30px 90px;
+    display: flex; /* Activates flexbox layout */
+    justify-content: center; /* Centers the content horizontally */
+    align-items: center; /* Vertically centers the text and image */
+    gap: 10px; /* Adds space between the photo and the paragraph */
+    min-height: 300px; /* Ensures the section has a minimum height */
+    padding: 30px 50px 30px 90px; /* Adds padding inside the section */
 }
 
 /* Container layout for Mobile screens */
@@ -137,10 +134,10 @@ p {
 
 .education-section {
     background-color: rgba(217, 224, 205, 0.3); /* Semi-transparent background for a softer look */
-    max-width: 600px;   /* Limits the width of the paragraph for better readability */
-    padding: 20px;        /* Adds padding inside the section */
-    margin: 20px;  
-    border-radius: 12px;
+    max-width: 600px; /* Limits the width of the paragraph for better readability */
+    padding: 20px; /* Adds padding inside the section */
+    margin: 20px; /* Adds space around the section */
+    border-radius: 12px; /* Adds rounded corners to the section */
     
 }
 
@@ -158,11 +155,11 @@ p.right-blockquote-text {
 
 .work-section {
     background-color: rgba(217, 224, 205, 0.3); /* Semi-transparent background for a softer look */
-    max-width: 600px;   /* Limits the width of the paragraph for better readability */
-    padding: 20px;        /* Adds padding inside the section */
-    margin: 20px;  
+    max-width: 600px; /* Limits the width of the paragraph for better readability */
+    padding: 20px; /* Adds padding inside the section */
+    margin: 20px; /* Adds space around the section */
     text-align: right; /* Aligns the content to the right */
-    border-radius: 12px;
+    border-radius: 12px; /* Adds rounded corners to the section */
    
 }
 
@@ -176,57 +173,57 @@ p.right-blockquote-text {
 
 .icon {
     max-width: 25%; /* Adjust the size of the icon */
-    height: auto;
+    height: auto; /* Maintains the icon aspect ratio */
 }
 
 .centered-title {
-    text-align: center;
+    text-align: center; /* Centers the title text */
     margin: 40px 0; /* Adds vertical spacing around the title */
 }
 
 .contact-icon-section {
-    display: flex;         /* Activates flexbox layout */
-    justify-content: center;
-    align-items: center;   /* Vertically centers the text and image */
-    min-height: 200px;
+    display: flex; /* Activates flexbox layout */
+    justify-content: center; /* Centers the content horizontally */
+    align-items: center; /* Vertically centers the text and image */
+    min-height: 200px; /* Ensures the section has a minimum height */ 
    
 }
 
 .icon-box {
-    display: flex;
+    display: flex; /* Activates flexbox layout */
     flex-direction: column; /* Stacks the icon and text vertically */
-    align-items: center;    /* Centers the icon and text horizontally */
-    margin: 0 20px;         /* Adds horizontal spacing between icons */
-    text-align: center;      /* Centers the text below the icon */
+    align-items: center; /* Centers the icon and text horizontally */
+    margin: 0 20px; /* Adds horizontal spacing between icons */
+    text-align: center; /* Centers the text below the icon */
 }
 
 
 
 a.icon-link:link {
-    color: #112917;
+    color: #112917; /* Sets the default link color to a dark green */
         
 }
 
 a.icon-link:visited {
-    color: #112917;
+    color: #112917; /* Keeps the visited link color consistent with the default link color */
 } 
 
 /* Mouse over link */
 a.icon-link:hover {
-    color: #EBE0CE;
+    color: #EBE0CE; /* Changes color on hover for better user experience */
 }
 
 a.return {
-    display: flex;
-    justify-content: flex-end;
+    display: flex; /* Activates flexbox layout */
+    justify-content: flex-end; /* Aligns the return link to the right */
 }
 
 
 .certifications-icon-section {
-    display: flex;         /* Activates flexbox layout */
-    justify-content: center;
-    align-items: center;   /* Vertically centers the text and image */
-    min-height: 200px;
+    display: flex; /* Activates flexbox layout */
+    justify-content: center; /* Centers the content horizontally */
+    align-items: center; /* Vertically centers the text and image */
+    min-height: 200px; /* Ensures the section has a minimum height */
     margin-bottom: 20px; /* Adds space below the section */
 }
 
@@ -239,16 +236,24 @@ a.return {
 
 img.certification-icon {
     max-width: 50%; /* Adjust the size of the icon */
-    height: auto;
-    border-radius: 12px;
+    height: auto; /* Maintains the icon aspect ratio */
+    border-radius: 12px; /* Adds rounded corners to the icon */
 }
 
 .projects-section {
-    display: flex;         /* Activates flexbox layout */
-    justify-content: center;
-    align-items: center;   /* Vertically centers the text and image */
-    min-height: 200px;
-    padding: 50px;
+    display: flex; /* Activates flexbox layout */
+    justify-content: center;  /* Centers the content horizontally */
+    align-items: center; /* Vertically centers the text and image */
+    gap: 30px; /* Adds space between the photo and the paragraph */
+    min-height: 300px; /* Ensures the section has a minimum height */
+    margin-top: 50px; /* Adds space around the section */
+    padding: 40px; /* Adds padding inside the section */
+}
+
+#naomi-photo {
+  max-width: 300px; /* Sets a fixed width for your image */
+  height: auto; /* Maintains the photo aspect ratio */
+  border-radius: 12px; /* Adds rounded corners to the photo */
 }
 
 /* Container layout for Mobile screens */
@@ -257,9 +262,8 @@ img.certification-icon {
     flex-direction: column; /* Switches alignment to vertical */
   }
 }
-
-
+ 
 footer {
-    min-height: 50px;
-    background-color: #5C7465;
+    min-height: 50px; /* Ensures the footer has a minimum height */
+    background-color: #5C7465; /* Matches the nav-bar color for a cohesive look */
 }
